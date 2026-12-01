@@ -58,4 +58,4 @@ as the Default code you have 3 buttons that you can press 1 is for the theme (co
 | 10 | Ceramic capacitor assortment (0.1 µF to 10 µF) | 1 kit | 100 nF decoupling for the regulator, 1-10 µF audio coupling and bias-node capacitors. | [BOJACK ceramic kit](https://www.amazon.com/dp/B07P7HRGT9) | $10 |
 | 11 | 2.54 mm single-row female header strips, 40-pin (pack of 20) | 1 pack | Sockets for the ESP32 board and the display, so nothing is soldered directly. Cut to length. | [Female headers 1x40](https://www.amazon.com/dp/B0GXKSB3VF) | $8 |
 | 12 | TO-220 heatsink + mounting kit (optional) | 1 pack | Keeps the L7809 cool if the VU-meter runs for long periods. | [TO-220 heatsink kit](https://www.amazon.com/dp/B078ZXZ1GN) | $8 |
-| 13 | Custom case | 1 (four pieces) | for mounting everything to it |  |  |
+| 13 | Custom case | 1 (four pieces) | for mounting everything to it | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796135995831049) | $23 |
