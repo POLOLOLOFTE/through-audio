@@ -59,3 +59,4 @@ as the Default code you have 3 buttons that you can press 1 is for the theme (co
 | 11 | 2.54 mm single-row female header strips, 40-pin (pack of 20) | 1 pack | Sockets for the ESP32 board and the display, so nothing is soldered directly. Cut to length. | [Female headers 1x40](https://www.amazon.com/dp/B0GXKSB3VF) | $8 |
 | 12 | TO-220 heatsink + mounting kit (optional) | 1 pack | Keeps the L7809 cool if the VU-meter runs for long periods. | [TO-220 heatsink kit](https://www.amazon.com/dp/B078ZXZ1GN) | $8 |
 | 13 | Custom case | 1 (four pieces) | for mounting everything to it | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796135995831049) | $23 |
+
