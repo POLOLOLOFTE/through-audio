@@ -30,8 +30,8 @@
 
 I did a bit of reserch for the perfect interface: i thoungh about a oled white and black screen and a light bar: they are preatty cool and i have to soon start to code because it will be harder
 
-![Screenshot 2026-10-27 160217](https://halflife.hackclub-assets.com/sessions/wH48oh6IuBiVIyg8Si5h46449JHEaWef/affd37c7bc4c410c2b9132f051573cdcbc203c87dae60fd66397c3ce05f3afed.png)
-yea it looks great!
+![Screenshot 2026-10-27 160217](https://halflife.hackclub-assets.com/sessions/wH48oh6IuBiVIyg8Si5h46449JHEaWef/affd37c7bc4c410c2b9132f051573cdcbc203c87dae60fd66397c3ce05f3afed.png) 
+yea it looks great! 
 and it will be better for me, to don't mess with colors🤣
 
 and the grat one:
@@ -65,7 +65,7 @@ btw here is the pcb that i'm working on, this time it will be so small!
 
 **5h**
 
-this time i took a bit of time understanding the circuit!
+this time i took a bit of time understanding the circuit! 
 and i came up with this: i may add anothe voltage regulator from 16v to 5 for the esp32:
 
 ![Screenshot 2026-10-29 171315](https://halflife.hackclub-assets.com/sessions/wH48oh6IuBiVIyg8Si5h46449JHEaWef/98c4dcfaff7ffd14a0092933d23ff15ecac97a410049aaa25c66b495049ea038.png)
@@ -158,7 +158,7 @@ btw this will be my last devlog for this project
 
 **1h**
 
-this time i promis i searched everywere and the least that i can find is this
+this time i promis i searched everywere and the least that i can find is this 
 
 ![image](https://halflife.hackclub-assets.com/sessions/wH48oh6IuBiVIyg8Si5h46449JHEaWef/77d96a76eb8a1f7b3164afd183d742b8a6a2c4aa35793245dac669dcc7504ec2.png)
 yea that is pathetic but it's all that i got the rest i have to buy hopefully with half life because i got none lol
