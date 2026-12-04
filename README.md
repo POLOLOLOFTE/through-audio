@@ -60,3 +60,4 @@ as the Default code you have 3 buttons that you can press 1 is for the theme (co
 | 12 | TO-220 heatsink + mounting kit (optional) | 1 pack | Keeps the L7809 cool if the VU-meter runs for long periods. | [TO-220 heatsink kit](https://www.amazon.com/dp/B078ZXZ1GN) | $8 |
 | 13 | Custom case | 1 (four pieces) | for mounting everything to it | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796135995831049) | $23 |
 
+the product were choosed on what you get : price ratio
