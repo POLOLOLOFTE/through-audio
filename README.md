@@ -23,6 +23,18 @@ as i sayed in the other projects i love music and it's a partof me, and have the
 - then you should connect the 16v power, the usb (only for power) and the jack for the input
 - enjoy!
 
+## Cad:
+thoose are the steps for the assembly of the case made in this week but the concepts were made the the week 2
+
+- start by printing off all of the 3 .obj files [here](https://github.com/POLOLOLOFTE/through-audio/tree/main/3d/customizable%20case)
+- then you have to place in the board as i sayed in the repo for [#Freedigital amp case](https://github.com/POLOLOLOFTE/-Freedigital-Amp)
+- after it you have to set all potenziometers switch and leds on the 4th piece where there are the holes for
+- then you have to wire up all of them using the schematic down here
+- after this connect everything to the main pcb trough the hole on the top of the case (made it speciffially for this use)
+- after this close the case from the top and there you have!
+> "Note!" this is Untested so armour up with glue and soder iron so feel free do make some adjustments
+
+
 ## Input and Output
 it has got only input:
 - Jack
