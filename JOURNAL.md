@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 3 | 32.5h | 8 |
+| Week 4 | Tier 2 | 32.5h | 8 |
 
 ## Contents
 
